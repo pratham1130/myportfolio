@@ -1,0 +1,123 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Archivo', sans-serif;
+    --font-body: 'Plus Jakarta Sans', sans-serif;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: #F2F1EC;
+    color: #111111;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.paper-grid-bg {
+  background-color: #F2F1EC;
+  background-image:
+    radial-gradient(circle at 22% 18%, rgba(255, 255, 255, 0.55) 0%, transparent 45%),
+    radial-gradient(circle at 78% 62%, rgba(0, 0, 0, 0.03) 0%, transparent 50%),
+    linear-gradient(to right, rgba(17, 17, 17, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(17, 17, 17, 0.055) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 36px 36px, 36px 36px;
+}
+
+.dark-paper-texture {
+  background-color: #0B0B0B;
+  background-image:
+    radial-gradient(circle at 18% 30%, rgba(255, 255, 255, 0.05) 0%, transparent 40%),
+    radial-gradient(circle at 82% 70%, rgba(255, 255, 255, 0.04) 0%, transparent 45%),
+    linear-gradient(125deg, rgba(255, 255, 255, 0.02) 0%, transparent 50%, rgba(0, 0, 0, 0.4) 100%);
+}
+
+.torn-band-clip {
+  clip-path: polygon(
+    0% 4.58%,
+    4.91% 8.10%,
+    8.95% 4.31%,
+    13.19% 7.58%,
+    17.27% 3.14%,
+    21.56% 7.32%,
+    26.08% 3.79%,
+    30.17% 8.63%,
+    34.21% 4.44%,
+    38.69% 8.10%,
+    42.63% 3.40%,
+    45.55% 6.27%,
+    47.69% 3.27%,
+    48.42% 3.40%,
+    50.75% 1.44%,
+    52.60% 3.53%,
+    55.82% 8.10%,
+    59.46% 4.18%,
+    63.89% 7.32%,
+    67.69% 2.88%,
+    72.17% 6.93%,
+    76.16% 3.66%,
+    80.58% 8.24%,
+    84.67% 4.44%,
+    88.81% 7.84%,
+    92.75% 4.05%,
+    96.20% 7.32%,
+    100% 5.36%,
+    100% 93.73%,
+    95.52% 97.39%,
+    91.24% 92.81%,
+    86.81% 96.99%,
+    82.58% 92.42%,
+    78.44% 97.65%,
+    73.82% 93.33%,
+    69.49% 98.17%,
+    65.50% 93.99%,
+    60.78% 98.56%,
+    56.35% 94.64%,
+    51.97% 98.69%,
+    47.49% 94.77%,
+    43.02% 98.69%,
+    38.73% 94.12%,
+    34.55% 97.65%,
+    30.41% 92.81%,
+    25.94% 97.39%,
+    21.51% 93.20%,
+    17.32% 98.17%,
+    12.85% 92.94%,
+    8.37% 96.86%,
+    3.89% 92.55%,
+    0% 95.95%
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #resume-print-sheet,
+  #resume-print-sheet * {
+    visibility: visible;
+  }
+  #resume-print-sheet {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    background: #ffffff;
+    color: #111111;
+  }
+}

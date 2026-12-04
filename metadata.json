@@ -1,0 +1,8 @@
+{
+  "name": "new portfolio",
+  "description": "UI/UX design, graphic design, and AI video creation portfolio of Vyas Pratham featuring selected works, skills, resume, and direct commission inquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
